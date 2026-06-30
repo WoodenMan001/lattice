@@ -22,15 +22,6 @@
     "cross-project",
     "monorepo"
   ],
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild",
-      "better-sqlite3",
-      "onnxruntime-node",
-      "protobufjs",
-      "sharp"
-    ]
-  },
   "scripts": {
     "build": "pnpm -r run build",
     "build:core": "pnpm --filter @qcqx/lattice-core run build",
